@@ -48,4 +48,6 @@ Until the startup probe succeeds, liveness & readiness probes are disabled.
 
 Below is a simple conceptual diagram of how all three probes work together inside Kubernetes:
 
+<img width="1170" height="730" alt="image" src="https://github.com/user-attachments/assets/a745dded-5446-45bd-b665-aa9431ab772e" />
+
 
